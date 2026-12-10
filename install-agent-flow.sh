@@ -112,3 +112,25 @@ ln -sFfn ~/.dotfiles/config/herdr/plugin-config/jmarbutt.spaces-pr-status/config
 npx skills add herdrdev/herdr --skill herdr -g
 
 print_installed "herdr"
+
+## SKILLS
+
+print_checking "skills"
+
+### Third-party (installed into ~/.agents/skills via skills.sh)
+
+npx skills add anthropics/skills --skill skill-creator -g
+npx skills add vercel-labs/skills --skill find-skills -g
+npx skills add github/gh-stack --skill gh-stack -g
+npx skills add mattpocock/skills --skill domain-modeling --skill grill-me --skill grill-with-docs --skill grilling --skill teach -g
+
+### Local (versioned in ~/.dotfiles/agents/skills)
+
+mkdir -p ~/.agents/skills ~/.claude/skills
+for skill in ~/.dotfiles/agents/skills/*/; do
+  name=$(basename "$skill")
+  ln -sFfn "${skill%/}" ~/.agents/skills/"$name"
+  ln -sFfn ../../.agents/skills/"$name" ~/.claude/skills/"$name"
+done
+
+print_installed "skills"
