@@ -129,6 +129,12 @@ type = "plugin_action"
 command = "jmarbutt.spaces-pr-status.open"
 description = "open this space's PR"
 
+[[keys.command]]
+key = "cmd+shift+r"
+type = "plugin_action"
+command = "jmarbutt.spaces-pr-status.refresh"
+description = "refresh PR statuses"
+
 ## herdr-reviewr
 
 [[keys.command]]

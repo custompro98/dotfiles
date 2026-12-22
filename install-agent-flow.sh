@@ -89,7 +89,6 @@ herdr integration install opencode
 
 ### Plugins
 
-herdr plugin install kryptamine/herdr-auto-title --yes
 herdr plugin install ChmaraX/herdr-nvim --yes
 herdr plugin install persiyanov/herdr-reviewr --yes
 herdr plugin install jmarbutt/herdr-spaces-pr-status --yes
